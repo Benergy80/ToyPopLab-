@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ToyPop Lab - Digital artisans transforming children's drawings into real 3D toys and collectibles. Your child's imagination, made real!">
+    <title>ToyPop Lab - One-of-a-Kind Toys from Your Child's Imagination</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&family=Comic+Neue:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav-bar">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-text">ToyPop Lab</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#quiz" class="nav-link">Fun Quiz</a></li>
+                <li><a href="#sketchbook" class="nav-link">Draw Now</a></li>
+                <li><a href="#upload" class="nav-link">Upload</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="mobile-toggle" id="mobileToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-line-1">One-of-a-Kind Toys</span>
+                    <span class="title-line-2">Made from Your Child's Imagination!</span>
+                </h1>
+                <p class="hero-subtitle">Your Child's Imagination, Made Real.</p>
+                <p class="hero-description">
+                    We transform children's drawings into real, full-color 3D collectibles and toys. 
+                    Every crayon stroke, every wild idea—brought to life as a tangible keepsake by skilled craftspeople.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#upload" class="btn btn-primary btn-lg">Start Creating</a>
+                    <a href="#how-it-works" class="btn btn-secondary btn-lg">See How It Works</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="images/ChewyHero.jpeg" alt="Child's drawing brought to life" class="floating">
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Trust Indicators -->
+    <section class="trust-section">
+        <div class="container">
+            <div class="trust-grid">
+                <div class="trust-item">
+                    <div class="trust-icon">✨</div>
+                    <h3>Handcrafted Quality</h3>
+                    <p>Every piece carefully crafted by skilled artisans</p>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon">🎨</div>
+                    <h3>True to Original</h3>
+                    <p>We preserve every detail of your child's drawing</p>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon">💝</div>
+                    <h3>Treasured Keepsake</h3>
+                    <p>Create memories that last a lifetime</p>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon">🌟</div>
+                    <h3>Child-Safe Materials</h3>
+                    <p>Non-toxic, durable, eco-friendly</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">From Imagination to Reality</h2>
+            <p class="section-subtitle">A simple journey from paper to treasure</p>
+
+            <!-- The 3 Main Steps -->
+            <div class="main-steps">
+                <div class="main-step">
+                    <div class="step-image-container">
+                        <img src="images/Step1.jpg" alt="Child drawing" class="step-image">
+                        <div class="step-number">1</div>
+                    </div>
+                    <h3>Your Child Draws</h3>
+                    <p>Any drawing, any style—crayon, marker, or pencil on paper</p>
+                </div>
+                <div class="main-step">
+                    <div class="step-image-container">
+                        <img src="images/Step2.jpeg" alt="Digital crafting" class="step-image">
+                        <div class="step-number">2</div>
+                    </div>
+                    <h3>We Craft in 3D</h3>
+                    <p>Our artisans digitally sculpt it into a three-dimensional form</p>
+                </div>
+                <div class="main-step">
+                    <div class="step-image-container">
+                        <img src="images/Step3.jpg" alt="Finished toy" class="step-image">
+                        <div class="step-number">3</div>
+                    </div>
+                    <h3>Hold the Real Thing</h3>
+                    <p>Receive your child's imagination as a real, colorful collectible</p>
+                </div>
+            </div>
+
+            <!-- Detailed Process -->
+            <div class="detailed-process">
+                <h3 class="process-title">The ToyPop Lab Experience</h3>
+                <div class="process-steps">
+                    <div class="process-step">
+                        <div class="process-image clickable-image" data-lightbox-index="0">
+                            <img src="images/Chewy1.jpg" alt="Upload your drawing">
+                            <div class="image-zoom-icon">🔍</div>
+                        </div>
+                        <div class="process-content">
+                            <h4>Upload</h4>
+                            <p>Take a photo of the drawing and upload it through our simple form</p>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <div class="process-image clickable-image" data-lightbox-index="1">
+                            <img src="images/Chewy3.jpg" alt="Digital sculpting">
+                            <div class="image-zoom-icon">🔍</div>
+                        </div>
+                        <div class="process-content">
+                            <h4>Digital Sculpting</h4>
+                            <p>Our craftspeople carefully translate the 2D drawing into a 3D digital model</p>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <div class="process-image clickable-image" data-lightbox-index="2">
+                            <img src="images/Chewy5.jpeg" alt="Segmentation">
+                            <div class="image-zoom-icon">🔍</div>
+                        </div>
+                        <div class="process-content">
+                            <h4>Segmentation</h4>
+                            <p>Every detail is carefully separated and prepared for precise manufacturing</p>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <div class="process-image clickable-image" data-lightbox-index="3">
+                            <img src="images/Chewy6.jpeg" alt="Manufacturing">
+                            <div class="image-zoom-icon">🔍</div>
+                        </div>
+                        <div class="process-content">
+                            <h4>Manufacturing</h4>
+                            <p>State-of-the-art full-color 3D printing brings it to physical life</p>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <div class="process-image clickable-image" data-lightbox-index="4">
+                            <img src="images/Chewy8.jpeg" alt="Quality check and packaging">
+                            <div class="image-zoom-icon">🔍</div>
+                        </div>
+                        <div class="process-content">
+                            <h4>Quality Check & Ship</h4>
+                            <p>Inspected, beautifully packaged, and delivered to your door</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Behind The Scenes Gallery -->
+    <section id="gallery" class="transformation-gallery">
+        <div class="container">
+            <h2 class="section-title">Behind the Scenes</h2>
+            <p class="section-subtitle">See how we transform drawings into real, treasured collectibles</p>
+
+            <!-- Process Photos Gallery -->
+            <div class="process-gallery">
+                <div class="process-photos">
+                    <div class="process-photo">
+                        <img src="images/Chewy7.jpg" alt="Crafting process" loading="lazy">
+                        <p>Careful assembly</p>
+                    </div>
+                    <div class="process-photo">
+                        <img src="images/Chewy2.jpg" alt="3D Rendering" loading="lazy">
+                        <p>3D Rendering</p>
+                    </div>
+                    <div class="process-photo">
+                        <img src="images/Chewy10.jpeg" alt="Happy customer" loading="lazy">
+                        <p>Pure joy delivered</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Trigger -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-card">
+                <h2 class="section-title">🦄 Not Sure What to Draw? 🐉</h2>
+                <p class="section-subtitle">Take our fun quiz to discover the perfect creature for your next creation!</p>
+                <button id="openQuizBtn" class="btn btn-primary btn-lg">
+                    Take the Quiz!
+                </button>
+            </div>
+        </div>
+    </section>
+    <section id="upload" class="upload-section">
+        <div class="container">
+            <h2 class="section-title">Start Your Journey</h2>
+            <p class="section-subtitle">Upload your child's drawing and we'll bring it to life</p>
+
+            <div class="upload-container">
+                <form id="uploadForm" class="upload-form">
+                    <!-- File Upload Area -->
+                    <div class="upload-area" id="uploadArea">
+                        <div class="upload-content" id="uploadContent">
+                            <div class="upload-icon">📸</div>
+                            <h3>Drop your drawing here</h3>
+                            <p>or click to browse</p>
+                            <input type="file" id="fileInput" accept="image/*" hidden>
+                            <button type="button" class="btn btn-secondary" id="browseBtn">Choose File</button>
+                            <p class="upload-hint">Accepted: JPG, PNG (Max 10MB)</p>
+                        </div>
+                        <div class="upload-preview hidden" id="uploadPreview">
+                            <img id="previewImage" src="" alt="Preview">
+                            <button type="button" class="remove-btn" id="removeBtn">✕</button>
+                        </div>
+                    </div>
+
+                    <!-- Form Fields -->
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="parentName">Your Name *</label>
+                            <input type="text" id="parentName" required placeholder="Parent/Guardian">
+                        </div>
+                        <div class="form-group">
+                            <label for="childName">Child's Name *</label>
+                            <input type="text" id="childName" required placeholder="Artist's name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" required placeholder="your@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone *</label>
+                            <input type="tel" id="phone" required placeholder="(123) 456-7890">
+                        </div>
+                    </div>
+
+                    <!-- Size Options -->
+                    <div class="form-section">
+                        <h3 class="form-section-title">Choose Your Size</h3>
+                        <div class="size-options">
+                            <label class="size-option">
+                                <input type="radio" name="size" value="small" required>
+                                <div class="size-card">
+                                    <div class="size-name">Keepsake</div>
+                                    <div class="size-dimension">4-6 inches</div>
+                                    <div class="size-price">From $120</div>
+                                </div>
+                            </label>
+                            <label class="size-option">
+                                <input type="radio" name="size" value="medium" checked>
+                                <div class="size-card recommended">
+                                    <div class="recommended-badge">Most Popular</div>
+                                    <div class="size-name">Display</div>
+                                    <div class="size-dimension">6-10 inches</div>
+                                    <div class="size-price">From $200</div>
+                                </div>
+                            </label>
+                            <label class="size-option">
+                                <input type="radio" name="size" value="large">
+                                <div class="size-card">
+                                    <div class="size-name">Showpiece</div>
+                                    <div class="size-dimension">10-14 inches</div>
+                                    <div class="size-price">From $350</div>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Material Options -->
+                    <div class="form-section">
+                        <h3 class="form-section-title">Select Material</h3>
+                        <div class="material-options">
+                            <label class="material-option">
+                                <input type="radio" name="material" value="standard" checked>
+                                <div class="material-card">
+                                    <div class="material-name">Full-Color Print</div>
+                                    <div class="material-desc">Vibrant colors, durable PLA</div>
+                                </div>
+                            </label>
+                            <label class="material-option">
+                                <input type="radio" name="material" value="premium">
+                                <div class="material-card">
+                                    <div class="material-name">Hand-Painted</div>
+                                    <div class="material-desc">Artisan-painted finish</div>
+                                    <div class="material-extra">+$80</div>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Special Requests -->
+                    <div class="form-group full-width">
+                        <label for="notes">Special Requests (Optional)</label>
+                        <textarea id="notes" rows="4" placeholder="Any special details about your child's drawing we should know?"></textarea>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary btn-lg btn-block">
+                            Get Started - Request Quote
+                        </button>
+                        <p class="form-note">We'll review your drawing and send you a detailed quote within 24 hours</p>
+                    </div>
+                </form>
+
+                <!-- Upload Tips -->
+                <div class="upload-tips">
+                    <h3>📷 Tips for Best Results</h3>
+                    <ul>
+                        <li>Use good lighting—natural daylight works great</li>
+                        <li>Make sure the entire drawing is visible</li>
+                        <li>Keep the photo clear and in focus</li>
+                        <li>Bold, colorful drawings translate beautifully</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- For Parents & Teachers -->
+    <section class="for-educators">
+        <div class="container">
+            <h2 class="section-title">Perfect for Classrooms & Groups</h2>
+            <div class="educator-content">
+                <div class="educator-benefits">
+                    <h3>Why Teachers Love ToyPop Lab</h3>
+                    <ul>
+                        <li>
+                            <span class="benefit-icon">🎓</span>
+                            <div>
+                                <strong>STEAM Learning</strong>
+                                <p>Show students how art meets technology</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="benefit-icon">🎨</span>
+                            <div>
+                                <strong>Classroom Projects</strong>
+                                <p>Group discounts for 5+ sculptures</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="benefit-icon">💼</span>
+                            <div>
+                                <strong>Purchase Orders</strong>
+                                <p>We accept PO payments from schools</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="benefit-icon">🌟</span>
+                            <div>
+                                <strong>Build Confidence</strong>
+                                <p>Students see their ideas matter</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="educator-cta">
+                    <h3>Special Programs Available</h3>
+                    <p>Fundraisers • Art Shows • Class Projects • STEAM Workshops</p>
+                    <a href="#contact" class="btn btn-primary">Contact Us for Group Pricing</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose">
+        <div class="container">
+            <h2 class="section-title">Why Families Choose ToyPop Lab</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Fast Turnaround</h3>
+                    <p>Most orders ready in 2-3 weeks</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💎</div>
+                    <h3>Museum Quality</h3>
+                    <p>Precise craftsmanship you can treasure</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌱</div>
+                    <h3>Eco-Friendly</h3>
+                    <p>Biodegradable, plant-based materials</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">✅</div>
+                    <h3>Child-Safe</h3>
+                    <p>Non-toxic, meets all safety standards</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎁</div>
+                    <h3>Gift-Ready</h3>
+                    <p>Beautiful packaging included</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">❤️</div>
+                    <h3>Made with Love</h3>
+                    <p>Each piece crafted individually</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Let's Chat!</h2>
+            <p class="section-subtitle">Questions? Special requests? We're here to help</p>
+
+            <div class="contact-grid">
+                <div class="contact-form-container">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="contactName">Name *</label>
+                            <input type="text" id="contactName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">Email *</label>
+                            <input type="email" id="contactEmail" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactSubject">Subject *</label>
+                            <input type="text" id="contactSubject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactMessage">Message *</label>
+                            <textarea id="contactMessage" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="/cdn-cgi/l/email-protection#1b737e7777745b6f74626b746b777a7935787476"><span class="__cf_email__" data-cfemail="28404d444447685c475158475844494a064b4745">[email&#160;protected]</span></a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">💬</div>
+                        <div>
+                            <h4>Response Time</h4>
+                            <p>We reply within 24 hours</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🌍</div>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Shipping across USA</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <h4>Follow Our Journey</h4>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon">Instagram</a>
+                            <a href="#" class="social-icon">Facebook</a>
+                            <a href="#" class="social-icon">Pinterest</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Logo Showcase -->
+    <section class="logo-showcase">
+        <div class="container">
+            <div class="logo-display">
+                <img src="images/GiraffeLogo1.png" alt="ToyPop Lab - Your Child's Imagination, Made Real" class="brand-logo">
+                <p class="logo-tagline">Your Child's Imagination, Made Real</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="images/GiraffeLogo1.png" alt="ToyPop Lab">
+                        <span>ToyPop Lab</span>
+                    </div>
+                    <p class="footer-tagline">
+                        Creating real, one-of-a-kind toys from children's imagination since 2024
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#quiz">Fun Quiz</a></li>
+                        <li><a href="#upload">Get Started</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Information</h4>
+                    <ul>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#shipping">Shipping</a></li>
+                        <li><a href="#materials">Materials</a></li>
+                        <li><a href="#care">Care Instructions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                        <li><a href="#terms">Terms of Service</a></li>
+                        <li><a href="#refund">Refund Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ToyPop Lab. One-of-a-kind toys for creative kids everywhere.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quiz Modal -->
+    <div id="quizModal" class="modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-dialog modal-lg">
+            <button class="modal-close" id="closeQuizModal">&times;</button>
+            <div class="modal-body">
+                <h2 class="modal-title">🦄 What Should You Draw? 🐉</h2>
+                <p class="modal-subtitle">Take our fun quiz to discover the perfect creature!</p>
+
+                <div class="quiz-container">
+                    <div id="quizQuestions" class="quiz-questions">
+                        <!-- Question 1 -->
+                        <div class="quiz-question active" data-question="1">
+                            <h3 class="question-title">What's your favorite color?</h3>
+                            <div class="quiz-options">
+                                <button class="quiz-option" data-value="red">
+                                    <span class="option-emoji">🔴</span>
+                                    <span class="option-text">Red</span>
+                                </button>
+                                <button class="quiz-option" data-value="blue">
+                                    <span class="option-emoji">🔵</span>
+                                    <span class="option-text">Blue</span>
+                                </button>
+                                <button class="quiz-option" data-value="green">
+                                    <span class="option-emoji">🟢</span>
+                                    <span class="option-text">Green</span>
+                                </button>
+                                <button class="quiz-option" data-value="yellow">
+                                    <span class="option-emoji">🟡</span>
+                                    <span class="option-text">Yellow</span>
+                                </button>
+                                <button class="quiz-option" data-value="purple">
+                                    <span class="option-emoji">🟣</span>
+                                    <span class="option-text">Purple</span>
+                                </button>
+                                <button class="quiz-option" data-value="pink">
+                                    <span class="option-emoji">🩷</span>
+                                    <span class="option-text">Pink</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Question 2 -->
+                        <div class="quiz-question" data-question="2">
+                            <h3 class="question-title">Where would you like to explore?</h3>
+                            <div class="quiz-options">
+                                <button class="quiz-option" data-value="land">
+                                    <span class="option-emoji">🏔️</span>
+                                    <span class="option-text">Mountains & Forests</span>
+                                </button>
+                                <button class="quiz-option" data-value="sea">
+                                    <span class="option-emoji">🌊</span>
+                                    <span class="option-text">Ocean & Sea</span>
+                                </button>
+                                <button class="quiz-option" data-value="sky">
+                                    <span class="option-emoji">☁️</span>
+                                    <span class="option-text">Sky & Clouds</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Question 3 -->
+                        <div class="quiz-question" data-question="3">
+                            <h3 class="question-title">Are you more brave or clever?</h3>
+                            <div class="quiz-options">
+                                <button class="quiz-option" data-value="brave">
+                                    <span class="option-emoji">🦁</span>
+                                    <span class="option-text">Brave & Strong</span>
+                                </button>
+                                <button class="quiz-option" data-value="clever">
+                                    <span class="option-emoji">🧠</span>
+                                    <span class="option-text">Clever & Wise</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Question 4 -->
+                        <div class="quiz-question" data-question="4">
+                            <h3 class="question-title">What's your favorite activity?</h3>
+                            <div class="quiz-options">
+                                <button class="quiz-option" data-value="adventure">
+                                    <span class="option-emoji">⚔️</span>
+                                    <span class="option-text">Going on Adventures</span>
+                                </button>
+                                <button class="quiz-option" data-value="peaceful">
+                                    <span class="option-emoji">🌸</span>
+                                    <span class="option-text">Peaceful & Calm</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Question 5 -->
+                        <div class="quiz-question" data-question="5">
+                            <h3 class="question-title">Pick a superpower!</h3>
+                            <div class="quiz-options">
+                                <button class="quiz-option" data-value="fly">
+                                    <span class="option-emoji">🪽</span>
+                                    <span class="option-text">Flying</span>
+                                </button>
+                                <button class="quiz-option" data-value="strength">
+                                    <span class="option-emoji">💪</span>
+                                    <span class="option-text">Super Strength</span>
+                                </button>
+                                <button class="quiz-option" data-value="swim">
+                                    <span class="option-emoji">🏊</span>
+                                    <span class="option-text">Underwater Breathing</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quiz Result -->
+                    <div id="quizResult" class="quiz-result hidden">
+                        <h3 class="result-title">Your Perfect Creature is...</h3>
+                        <div class="result-content">
+                            <div class="result-emoji" id="resultEmoji">🦄</div>
+                            <h4 class="result-name" id="resultName">Unicorn</h4>
+                            <p class="result-description" id="resultDescription">
+                                A magical horse with a spiraling horn and rainbow mane!
+                            </p>
+                            <div class="result-tips">
+                                <h5>Drawing Tips:</h5>
+                                <ul id="resultTips">
+                                    <li>Draw a horse body</li>
+                                    <li>Add a magical horn on the forehead</li>
+                                    <li>Give it a flowing, colorful mane and tail</li>
+                                    <li>Add sparkles and stars around it!</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="result-actions">
+                            <button class="btn btn-secondary" id="restartQuiz">Take Quiz Again</button>
+                            <button class="btn btn-primary" id="startDrawingFromQuiz">Start Drawing!</button>
+                        </div>
+                    </div>
+
+                    <!-- Progress Indicator -->
+                    <div id="quizProgress" class="quiz-progress">
+                        <div class="progress-dots">
+                            <div class="progress-dot active"></div>
+                            <div class="progress-dot"></div>
+                            <div class="progress-dot"></div>
+                            <div class="progress-dot"></div>
+                            <div class="progress-dot"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sketchbook Modal -->
+    <div id="sketchbookModal" class="modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-dialog modal-xl">
+            <button class="modal-close" id="closeSketchbookModal">&times;</button>
+            <div class="modal-body">
+                <h2 class="modal-title">🎨 Draw Your Creation! ✏️</h2>
+                <p class="modal-subtitle">Create your masterpiece, then turn it into a real toy!</p>
+
+                <div class="sketchbook-container">
+                    <div class="sketchbook-tools">
+                        <div class="tool-group">
+                            <h4>🖌️ Brush Size</h4>
+                            <input type="range" id="brushSize" min="2" max="50" value="5" class="brush-slider">
+                            <span id="brushSizeValue">5px</span>
+                        </div>
+
+                        <div class="tool-group">
+                            <h4>🎨 Colors</h4>
+                            <div class="color-palette">
+                                <button class="color-btn active" data-color="#000000" style="background: #000000;"></button>
+                                <button class="color-btn" data-color="#FF0000" style="background: #FF0000;"></button>
+                                <button class="color-btn" data-color="#FF6B00" style="background: #FF6B00;"></button>
+                                <button class="color-btn" data-color="#FFD700" style="background: #FFD700;"></button>
+                                <button class="color-btn" data-color="#00FF00" style="background: #00FF00;"></button>
+                                <button class="color-btn" data-color="#0066FF" style="background: #0066FF;"></button>
+                                <button class="color-btn" data-color="#A020F0" style="background: #A020F0;"></button>
+                                <button class="color-btn" data-color="#FF69B4" style="background: #FF69B4;"></button>
+                                <button class="color-btn" data-color="#8B4513" style="background: #8B4513;"></button>
+                                <button class="color-btn" data-color="#FFFFFF" style="background: #FFFFFF; border: 2px solid #ccc;"></button>
+                            </div>
+                            <div class="custom-color-group">
+                                <label for="customColor">Custom:</label>
+                                <input type="color" id="customColor" value="#000000">
+                            </div>
+                        </div>
+
+                        <div class="tool-group">
+                            <h4>🛠️ Tools</h4>
+                            <div class="tool-buttons">
+                                <button id="eraserBtn" class="tool-btn">
+                                    <span>🧽</span> Eraser
+                                </button>
+                                <button id="clearBtn" class="tool-btn danger">
+                                    <span>🗑️</span> Clear All
+                                </button>
+                                <button id="undoBtn" class="tool-btn">
+                                    <span>↶</span> Undo
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="canvas-wrapper">
+                        <canvas id="drawingCanvas" width="800" height="600"></canvas>
+                        <div class="canvas-overlay" id="canvasInstructions">
+                            <div class="instruction-content">
+                                <div class="instruction-icon">✨</div>
+                                <h3>Start Drawing!</h3>
+                                <p>Click or tap to begin your masterpiece</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sketchbook-actions">
+                        <button id="downloadDrawing" class="btn btn-secondary btn-lg">
+                            📥 Download My Drawing
+                        </button>
+                        <button id="useDrawingBtn" class="btn btn-primary btn-lg">
+                            🚀 Use This Drawing for My Toy!
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-dialog">
+            <button class="modal-close" id="closeSuccessModal">&times;</button>
+            <div class="modal-body">
+                <div class="modal-icon">✨</div>
+                <h3>Thank You!</h3>
+                <p id="modalMessage">We've received your submission and will be in touch soon!</p>
+                <button class="btn btn-primary" id="closeSuccessBtn">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Image Lightbox -->
+    <div id="lightboxModal" class="modal lightbox-modal">
+        <div class="modal-overlay"></div>
+        <div class="lightbox-container">
+            <button class="modal-close" id="closeLightbox">&times;</button>
+            <button class="lightbox-nav lightbox-prev" id="lightboxPrev">‹</button>
+            <button class="lightbox-nav lightbox-next" id="lightboxNext">›</button>
+            <div class="lightbox-content">
+                <img id="lightboxImage" src="" alt="">
+                <div class="lightbox-caption" id="lightboxCaption"></div>
+            </div>
+            <div class="lightbox-counter" id="lightboxCounter">1 / 5</div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
