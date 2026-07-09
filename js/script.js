@@ -774,12 +774,18 @@ function initUploadForm() {
     if (form) {
         form.addEventListener('submit', (e) => {
             e.preventDefault();
-            
+
             if (!uploadedFile) {
                 alert('Please upload a drawing first.');
                 return;
             }
-            
+
+            const consentCheckbox = document.getElementById('consentCheckbox');
+            if (consentCheckbox && !consentCheckbox.checked) {
+                alert('Please confirm you are the parent or legal guardian and consent to our Privacy Policy before submitting.');
+                return;
+            }
+
             showSuccessMessage('Thank you! We\'ve received your order and will contact you soon.');
             
             form.reset();
